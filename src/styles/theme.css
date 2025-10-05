@@ -1,0 +1,46 @@
+/*  GLOBAL THEME VARIABLES */
+
+/* Color variables  */
+:root {
+  /* Primary color palette */
+  --black: #000000;
+  --white: #ffffff;
+  --purple-900: #3A014A; 
+  --purple-200: #DBC7F0; 
+
+  /* Accent colors for text highlights */
+  --accent-strong: var(--purple-200);      /* bright highlight color */
+  --accent-soft: rgba(219, 199, 240, 0.85); /* softer version for subtle emphasis */
+  --accent-pink: rgb(255, 209, 102);
+
+  /* Text colors */
+  --text-primary: var(--white);  /* main text color */
+  --text-muted: #E6E6E6;         /* less important text */
+
+  /* Background gradient for hero section */
+  --hero-gradient: linear-gradient(
+    180deg,
+    #000000 0%,
+    #0b0010 12%,
+    #240133 28%,
+    #3A014A 44%,
+    #5a1f72 60%,
+    #8a5aa5 76%,
+    #cdb4e6 90%,
+    #ffffff 100%
+  );
+
+  /* subtle lighting/noise layers to avoid banding */
+  --hero-noise-1: radial-gradient(1200px 500px at 20% 10%, rgba(255,255,255,.06) 0%, transparent 70%);
+  --hero-noise-2: radial-gradient(1000px 400px at 80% 0%, rgba(255,255,255,.04) 0%, transparent 65%);
+
+
+}
+
+/*  GLOBAL BASE STYLES (optional) */
+html, body {
+  color: var(--text-primary);
+  background: var(--black);
+  margin: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+}

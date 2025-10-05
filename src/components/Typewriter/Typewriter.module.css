@@ -1,0 +1,57 @@
+.codeLine {
+  margin: 0;
+  padding: 24px;
+  width: 100%;
+  max-width: 560px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  white-space: pre-wrap;
+  overflow: hidden;
+  position: relative;
+}
+
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* accent highlight for Hello World */
+:global(.accent) {
+  color: var(--accent-pink);
+  font-weight: 600;
+}
+
+.text {
+  white-space: pre-wrap;
+}
+
+.caret {
+  display: inline-block;
+  width: 2px;                 /* thickness of the caret */
+  height: 1.5em;              /* match line height */
+  margin-left: 2px;           /* tiny gap from last char */
+  background: var(--accent-soft);
+  animation: blink 1s step-end infinite;
+  vertical-align: -0.15em;    /* tweak to align with baseline */
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Make the text bigger, like a code headline */
+.text {
+  font-size: 1.8rem;        /* bigger font */
+  font-weight: 500;         /* slight emphasis */
+  line-height: 1.3;         /* tighter spacing */
+  color: var(--text-primary);
+}
+
+

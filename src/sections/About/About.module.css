@@ -1,0 +1,74 @@
+/* Hero background: black → purples → white  */
+.heroSection {
+    width: 100%;        
+    min-height: 70vh;   
+    background:
+        var(--hero-noise-1),
+        var(--hero-noise-2),
+        var(--hero-gradient);
+    color: var(--text-primary);
+    display: flex;
+}
+
+
+
+.grid {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr; 
+}
+
+/* LEFT COLUMN  */
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px; 
+}
+
+/* The code block area  */
+.codeBlock {
+    margin: 0;
+    padding: 24px;
+    width: 100%;
+    max-width: 560px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    white-space: pre-wrap;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.right {
+  min-height: 320px;        
+  display: grid;
+  overflow: hidden;
+  align-items: end;         /* bottom */
+  justify-items: center;    /* center */
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;  
+  object-position: center bottom; 
+}
+
+
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .left, .right {
+    min-height: 260px;
+  }
+  .photo {
+    max-width: 320px;
+  }
+}

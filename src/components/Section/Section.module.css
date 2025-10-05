@@ -1,0 +1,18 @@
+.section {
+  width: 100vw;             /* full viewport width */
+  min-height: 100vh;        /* full viewport height if needed */
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.section__container {
+  width: 100%;              /* full width inside section */
+  margin: 0;
+  padding: 0;
+}
+
+.section__title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
